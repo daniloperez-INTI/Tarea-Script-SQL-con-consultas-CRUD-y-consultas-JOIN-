@@ -1,7 +1,7 @@
--- TAREA SCRIPT SQL CON CONSULTAS CRUD Y CONSULTAS JOIN
+-- TAREA SCRIPT SQL CON CONSULTAS CRUD Y CONSULTAS JOIN  
 -- 1 Insertar propietario | Agregar un nuevo propietario
 INSERT INTO owners ( first_name, last_name,company_name, email, phone,tax_id, address_line1, address_line2,city, state, country, postal_code )
-VALUES ('Danilo', 'Pérez','Resort los Perez', 'danilo.perez@email.com', '+50312345678','NA','kilomegro 15',' ruta panoramica','san salvador','san salvadro','el salvador','NA');
+VALUES ('Danilo', 'Pérez','Resort los Perez', 'danilo.perez@email.com', git status'+50312345678','NA','kilomegro 15',' ruta panoramica','san salvador','san salvadro','el salvador','NA');
 
 -- 2 Insertar alojamiento | Crear alojamiento vinculado
 INSERT INTO accommodations (accommodation_id, owner_id, accommodation_type_id, location_id, name,description,max_guests,bedroom_count,bathroom_count, base_price_per_night,currency_code,is_active )
